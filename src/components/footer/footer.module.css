@@ -1,0 +1,15 @@
+.footer {
+  /* border: 3px solid red; */
+  margin-top: auto; /* Push footer to bottom */
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.footer p {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  letter-spacing: 0.07em;
+}
